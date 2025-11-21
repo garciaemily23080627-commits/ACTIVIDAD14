@@ -1,0 +1,97 @@
+body{
+    background: rgb(163, 200, 192);
+}
+h1 {
+    text-align: center;
+    background: #465027;
+    line-height: 60px;
+    color: #deff00;
+   }
+
+h3 {
+    color: red;
+    text-decoration: underline;
+    text-shadow: 2px 2px #a7cc00;
+   }
+
+p {
+    font-family:Arial, Helvetica,
+                sans-serif, "Myriad Pro";
+                /* tipo de letra a la fuente */
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: purple;
+   }
+
+.forma {
+    font-style: italic;
+    text-transform: lowercase;
+    word-spacing: 20px;
+    letter-spacing: 10px;
+    text-shadow: 2px 2px #a7cc00;
+    }
+
+table {
+    background: rgb(180, 175, 175);
+    color: red;
+    font-size: 30px;
+    }
+
+h2 {
+    background: #848581;
+    line-height: 60px;
+    color: #deff00;
+    }
+
+a {
+    text-decoration: none;
+    font-size: 30px;
+    background: rgb(83, 184, 243);
+    margin: 10px 20px 10px 50px;
+    padding: 10px 20px;
+    }
+
+a:link {
+    color: red; /* unvisited links */
+    }
+
+a:visited {
+    color: white; /* visited links */
+    }
+
+a:hover {
+    background: #d8abab; /* link on hover */
+    color: green;
+    text-decoration: underline;
+    }
+
+a:active {
+    background:#FFFF00; /cuando presionas en el enlace/
+    }
+
+.menu {
+    list-style:none;
+    margin: 0;
+    padding:0;
+    background: #edbebe;
+    width: 100%;
+    width: 1200px;
+    height: 80px;
+    }.menu li a:hover {
+        background: #ff8000;
+        color: #a14242;
+    }
+
+.menu li {
+    display:inline-block;
+    }
+
+menu li a {
+    color: rgb(128, 0, 128);
+    padding: 10px 30px;
+    }
+
+menu li a:active {
+    background: #b3ff00; /cuando presionas en el enlace/
+}

@@ -1,0 +1,59 @@
+body{
+    background: rgb(192, 141, 123);
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+header, .main, footer {
+    width: 90%;
+    margin: 20px;
+}
+header nav {
+    background: rgb(250, 202, 125);
+    overflow: hidden;
+}
+header nav ul {
+    list-style-type: none;
+}
+header nav ul li {
+    float: left;
+}
+header nav ul li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration:none;
+    font-size: 30px;
+    color: #ffffff;
+}
+header nav ul li a:hover {
+    background: rgb(233, 128, 8);
+}
+.main .articulos {
+    width: 68.5%;
+    float: left;
+    margin-right: 1.5%;
+}
+aside {
+    width: 30%;
+    background: rgb(216, 186, 100);
+    float: left;
+    padding: 20px;
+}
+.main .articulos article {
+    background: rgb(212, 197, 83);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+footer {
+    background: #000;
+    color: #ffff;
+    clear: both;
+    padding: 10px 0px;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+img {
+    width: 100px;
+}
